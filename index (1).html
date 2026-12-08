@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#075be8">
+<title>Lifeboy Data | Home</title>
+<style>
+:root{--blue:#075be8;--blue2:#0648bd;--yellow:#ffd52a;--ink:#17233b;--muted:#6d7890;--bg:#f3f6fc;--white:#fff;--line:#e8edf5;--green:#159b62}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);font-family:Arial,Helvetica,sans-serif;color:var(--ink)}
+button{font:inherit;cursor:pointer;border:0}.top{background:var(--blue);color:white;padding:15px max(16px,calc((100% - 1180px)/2));display:flex;align-items:center;justify-content:space-between;gap:12px;box-shadow:0 3px 12px #123b8020}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px}.logo{width:38px;height:38px;border-radius:12px;background:var(--yellow);color:var(--blue);display:grid;place-items:center;font-weight:900}.top-actions{display:flex;gap:8px}.top-actions button{background:#ffffff20;color:white;border:1px solid #ffffff45;border-radius:10px;padding:9px 12px}
+.shell{max-width:1180px;margin:22px auto;padding:0 16px;display:grid;grid-template-columns:225px 1fr;gap:20px}
+.side,.panel,.stat{background:var(--white);border:1px solid var(--line);border-radius:16px}.side{padding:14px;height:max-content}.side small{display:block;color:var(--muted);font-weight:700;padding:9px 10px}.nav{display:flex;align-items:center;gap:11px;width:100%;text-align:left;padding:11px 10px;margin:2px 0;border-radius:10px;background:white;color:#35415a}.nav.active{background:#eaf1ff;color:var(--blue);font-weight:700}.nav .ico{width:22px;text-align:center}.main{min-width:0}.welcome{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:2px 0 17px}.welcome h1{font-size:25px;margin:0 0 5px}.welcome p{margin:0;color:var(--muted)}.online{white-space:nowrap;background:#e8f8f0;color:var(--green);padding:9px 12px;border-radius:30px;font-size:12px;font-weight:700}.dot{display:inline-block;width:7px;height:7px;background:var(--green);border-radius:50%;margin-right:6px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:16px}.stat{padding:15px}.stat .label{font-size:12px;color:var(--muted)}.stat strong{display:block;font-size:22px;margin-top:7px}.stat em{font-style:normal;color:var(--blue);font-size:11px}
+.panel{padding:17px;margin-bottom:16px}.panel-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:14px}.panel h2{font-size:16px;margin:0}.sub{font-size:12px;color:var(--muted)}.order-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.network{border:1px solid var(--line);background:#fff;border-radius:13px;padding:14px;text-align:left}.network:hover{border-color:var(--blue);background:#f7faff}.network b{display:block;margin:7px 0 3px}.network span{font-size:12px;color:var(--muted)}.network .symbol{font-size:22px}.yellow-btn{background:var(--yellow);color:#18233b;border-radius:10px;padding:11px 15px;font-weight:800}.blue-btn{background:var(--blue);color:white;border-radius:10px;padding:11px 15px;font-weight:700}.quick{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.quick button{background:#f6f8fd;border:1px solid var(--line);padding:13px 8px;border-radius:12px;color:var(--ink)}.quick span{display:block;font-size:21px;margin-bottom:7px}.quick b{font-size:12px}.table-wrap{overflow-x:auto}table{width:100%;border-collapse:collapse;min-width:490px}th,td{text-align:left;padding:12px 9px;border-bottom:1px solid var(--line);font-size:12px}th{color:var(--muted);font-weight:600}.status{color:var(--green);background:#e8f8f0;padding:5px 8px;border-radius:20px;font-weight:700}.balance{background:linear-gradient(120deg,var(--blue),#2878f4);color:white;border-radius:15px;padding:17px;display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:16px}.balance small{opacity:.85}.balance strong{display:block;font-size:23px;margin-top:5px}.balance .yellow-btn{white-space:nowrap}.saved{display:flex;justify-content:space-between;align-items:center;gap:10px;border-top:1px solid var(--line);padding:12px 0}.saved:first-of-type{border-top:0}.saved small{display:block;color:var(--muted);margin-top:4px}.footer{text-align:center;color:var(--muted);font-size:11px;padding:12px}
+@media(max-width:780px){.shell{grid-template-columns:1fr;margin-top:14px}.side{display:none}.stats{grid-template-columns:repeat(2,1fr)}.welcome h1{font-size:21px}.order-grid{grid-template-columns:1fr}.quick{grid-template-columns:repeat(4,1fr)}}
+@media(max-width:420px){.top{padding:12px}.brand{font-size:17px}.top-actions button{padding:8px}.welcome{align-items:flex-start;flex-direction:column}.quick{grid-template-columns:repeat(2,1fr)}.balance{align-items:flex-start;flex-direction:column}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="brand"><div class="logo">L</div> Lifeboy Data</div>
+  <div class="top-actions"><button onclick="notice('Notifications will be available when the customer system is connected')">🔔</button><button onclick="document.getElementById('mobileMenu').scrollIntoView({behavior:'smooth'})">☰ Menu</button></div>
+</header>
+<div class="shell">
+<aside class="side" id="mobileMenu">
+  <small>MAIN MENU</small>
+  <button class="nav active"><span class="ico">⌂</span> Dashboard</button>
+  <button class="nav" onclick="notice('Buy Data will be connected to the supplier API later')"><span class="ico">📶</span> Buy Data</button>
+  <button class="nav" onclick="notice('Order history will appear here after the backend is connected')"><span class="ico">🧾</span> Orders</button>
+  <button class="nav" onclick="notice('Wallet and deposits will be connected in a later step')"><span class="ico">💳</span> Deposit</button>
+  <button class="nav" onclick="notice('Agent accounts will be added in a later step')"><span class="ico">👥</span> Agents</button>
+  <button class="nav" onclick="notice('Promo codes will be added in a later step')"><span class="ico">🎟️</span> Promo Codes</button>
+  <button class="nav" onclick="notice('Settings will be available in the full system')"><span class="ico">⚙️</span> Settings</button>
+  <small>MORE</small>
+  <button class="nav" onclick="notice('Help and support details will be added')"><span class="ico">💬</span> Help & Support</button>
+</aside>
+<main class="main">
+  <div class="welcome"><div><h1>Welcome to Lifeboy Data</h1><p>Your simple and reliable data platform</p></div><div class="online"><span class="dot"></span>System online · <span id="uptime">00:00:00</span></div></div>
+  <div class="stats">
+    <div class="stat"><div class="label">ORDERS TODAY</div><strong>—</strong><em>Connect system to view</em></div>
+    <div class="stat"><div class="label">DATA SOLD TODAY</div><strong>—</strong><em>Live figures coming later</em></div>
+    <div class="stat"><div class="label">REVENUE TODAY</div><strong>GH₵ —</strong><em>Live figures coming later</em></div>
+    <div class="stat"><div class="label">ACCOUNT BALANCE</div><strong>GH₵ —</strong><em>Secure wallet connection later</em></div>
+  </div>
+  <section class="balance"><div><small>YOUR LIFEBОY DATA WALLET</small><strong>GH₵ — —</strong><small>Balance will show after secure account setup</small></div><button class="yellow-btn" onclick="notice('Deposit options will be connected after payment setup')">Deposit Now</button></section>
+  <section class="panel">
+    <div class="panel-head"><div><h2>Place a New Order</h2><div class="sub">Choose a network to get started</div></div><span class="sub">3 networks</span></div>
+    <div class="order-grid">
+      <button class="network" onclick="notice('MTN data ordering will be connected to DataMart API')"><div class="symbol">🟡</div><b>MTN Data</b><span>Choose an MTN bundle</span></button>
+      <button class="network" onclick="notice('Telecel data ordering will be connected to DataMart API')"><div class="symbol">🔴</div><b>Telecel Data</b><span>Choose a Telecel bundle</span></button>
+      <button class="network" onclick="notice('AT data ordering will be connected to DataMart API')"><div class="symbol">🔵</div><b>AirtelTigo Data</b><span>Choose an AT bundle</span></button>
+    </div>
+  </section>
+  <section class="panel">
+    <div class="panel-head"><h2>Quick Actions</h2><span class="sub">Easy access</span></div>
+    <div class="quick">
+      <button onclick="notice('Your orders will appear here after connection')"><span>🧾</span><b>Orders</b></button>
+      <button onclick="notice('Reports will be available in the admin dashboard')"><span>📊</span><b>Reports</b></button>
+      <button onclick="notice('Saved numbers will be loaded from your customer records after setup')"><span>📱</span><b>Saved Numbers</b></button>
+      <button onclick="notice('Promo code redemption will be added later')"><span>🎟️</span><b>Promo Code</b></button>
+    </div>
+  </section>
+  <section class="panel">
+    <div class="panel-head"><div><h2>Recent Orders</h2><div class="sub">Your latest customer transactions</div></div><button class="blue-btn" onclick="notice('Full order history will be available after connection')">View All</button></div>
+    <div class="table-wrap"><table><thead><tr><th>NETWORK</th><th>PHONE</th><th>BUNDLE</th><th>AMOUNT</th><th>STATUS</th></tr></thead><tbody><tr><td colspan="5" style="text-align:center;color:#6d7890;padding:22px">No live orders yet — connect your order system to display real transactions</td></tr></tbody></table></div>
+  </section>
+  <section class="panel">
+    <div class="panel-head"><div><h2>Buy Again</h2><div class="sub">Saved customer numbers will appear here</div></div></div>
+    <div class="saved"><div><b>Saved numbers</b><small>No customer phone numbers are stored in this preview</small></div><span>🔒</span></div>
+  </section>
+  <div class="footer">© 2026 Lifeboy Data · Secure data services</div>
+</main>
+</div>
+<script>
+const started=Date.now();
+function tick(){let s=Math.floor((Date.now()-started)/1000),h=String(Math.floor(s/3600)).padStart(2,'0'),m=String(Math.floor(s%3600/60)).padStart(2,'0'),sec=String(s%60).padStart(2,'0');document.getElementById('uptime').textContent=`${h}:${m}:${sec}`}
+setInterval(tick,1000);tick();
+function notice(message){alert(message)}
+</script>
+</body>
+</html>
